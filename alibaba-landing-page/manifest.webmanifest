@@ -1,0 +1,20 @@
+{
+  "name": "علی‌بابا | رزرو بلیط هواپیما، هتل، قطار و تور",
+  "short_name": "علی‌بابا",
+  "description": "نسخه مفهومی و نمایشی صفحه فرود برای رزرو بلیط هواپیما، هتل، قطار، اتوبوس و تور.",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#14433C",
+  "background_color": "#F7F2E9",
+  "icons": [
+    {
+      "src": "assets/brand/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Placeholder domain: replace alibaba-concept.example before launch. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://alibaba-concept.example/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://alibaba-concept.example/assets/img/hero-1200.webp</image:loc>
+      <image:caption>قاب طاقی یک حیاط ایرانی با چمدان چرمی و بلیط کاغذی در نور صبح</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://alibaba-concept.example/assets/img/dest-mashhad.webp</image:loc>
+      <image:caption>گنبد فیروزه‌ای و گلدسته‌های حرم در سپیده‌دم مشهد</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://alibaba-concept.example/assets/img/dest-kish.webp</image:loc>
+      <image:caption>ساحل فیروزه‌ای کیش با نخل و لنج در افق</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://alibaba-concept.example/assets/img/dest-shiraz.webp</image:loc>
+      <image:caption>باغ ایرانی شیراز با سروهای بلند و استخر کاشی‌کاری</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://alibaba-concept.example/assets/img/dest-isfahan.webp</image:loc>
+      <image:caption>پل تاریخی اصفهان با قوس‌های روشن در غروب</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://alibaba-concept.example/assets/img/dest-istanbul.webp</image:loc>
+      <image:caption>عبور کشتی از تنگه بسفر در غروب استانبول</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://alibaba-concept.example/assets/img/dest-dubai.webp</image:loc>
+      <image:caption>تپه‌های شنی دبی با خط آسمان در افق</image:caption>
+    </image:image>
+  </url>
+</urlset>
